@@ -47,7 +47,7 @@ About 1 in 5 outpatient appointments (20.2 %) is missed. Missed slots waste clin
 ```
 No_Show_Medical_Appointment_Prediction/
 ├── noshow_pipeline_final_code.ipynb
-├── report/IEEE_NoShow_Report.docx
+├── report/NoShow_Report.docx
 ├── slides/NoShow_presentation.pptx
 ├── figures/
 │   ├── pipeline_flow.png
@@ -63,44 +63,15 @@ No_Show_Medical_Appointment_Prediction/
 |---|---|
 | `notebooks/noshow_pipeline.ipynb` | The full pipeline, run top to bottom: data cleaning, feature engineering, EDA, IQR outlier capping, stratified split, six classifiers with SMOTE and grid search, train-vs-validation overfitting check, XGBoost feature importance, FP-Growth association rules, K-Means segmentation for new and returning patients, and the segment strategy table. Outputs are saved in the notebook. |
 | `report/IEEE_NoShow_Report.docx` | 8-page IEEE conference-format report: abstract, introduction, related work, methods, problem formulation (14 equations), results, discussion, conclusion, summary table and 18 references. |
-| `slides/NoShow_presentation.pptx` | 12-minute presentation deck (29 slides) covering the problem, data, EDA, models, rules and segments. |
+| `slides/NoShow_presentation.pptx` | presentation deck (29 slides) covering the problem, data, EDA, models, rules and segments. |
 | `figures/pipeline_flow.png` | Pipeline flow diagram used in the report and this README. |
 | `figures/train_vs_validation.png` | Train vs validation accuracy and F1 for each model (overfitting check). |
 | `figures/xgboost_importance.png` | XGBoost built-in and permutation feature importance. |
 | `figures/cluster_noshow_rates.png` | No-show rate per K-Means cluster against the overall rate. |
-| `data/` | Placeholder folder for the Kaggle CSV. The data is not redistributed. |
 | `requirements.txt` | Python packages needed to run the notebook. |
-| `.gitignore` | Keeps data files, checkpoints and virtual environments out of git. |
 
-## Getting started
 
-1. Clone the repository:
-
-```bash
-git clone https://github.com/mahua01/No_Show_Medical_Appointment_Prediction.git
-cd No_Show_Medical_Appointment_Prediction
-```
-
-2. Download the data from Kaggle: <https://www.kaggle.com/datasets/joniarroba/noshowappointments>
-3. Save the CSV as `data/Medical_no_show_dataset.csv`. The notebook reads this name, so edit the `read_csv` call if you keep the original `KaggleV2-May-2016.csv`.
-4. Install the packages and open the notebook:
-
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-jupyter notebook notebooks/noshow_pipeline.ipynb
-```
 
 Run the notebook from the repository root, or edit the data path in the first code cells so it points to `data/`.
 
-## Limitations
 
-One city and about six weeks of visits; no clinical, transport or time-of-day variables; SMOTE leaves probabilities uncalibrated and the 0.5 threshold is not cost-tuned; segment strategies are proposals that have not been tested in practice.
-
-## Data and license
-
-Data: Kaggle *Medical Appointment No Shows* (not redistributed here; follow the dataset's own terms). Add a license for the code before publishing.
-
-## Acknowledgments
-
-Thanks to the CSC 6740 instructor and teaching staff.
