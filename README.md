@@ -46,7 +46,7 @@ About 1 in 5 outpatient appointments (20.2 %) is missed. Missed slots waste clin
 
 ```
 No_Show_Medical_Appointment_Prediction/
-├── notebooks/noshow_pipeline.ipynb
+├── notebooks/noshow_pipeline_final_code.ipynb
 ├── report/IEEE_NoShow_Report.docx
 ├── slides/NoShow_presentation.pptx
 ├── figures/
@@ -54,7 +54,6 @@ No_Show_Medical_Appointment_Prediction/
 │   ├── train_vs_validation.png
 │   ├── xgboost_importance.png
 │   └── cluster_noshow_rates.png
-├── data/                  (empty; dataset not committed)
 ├── requirements.txt
 ├── .gitignore
 └── README.md
